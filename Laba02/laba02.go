@@ -18,7 +18,7 @@ func opredelitZnak(chislo int) string {
 	return "Zero"
 }
 
-// длина строки
+
 func dlinaStroki(stroka string) int {
 	return len(stroka)
 }
@@ -33,7 +33,7 @@ func (p Rectangle) Ploshad() float64 {
 	return p.shirina * p.vysota
 }
 
-// среднее двух целых
+
 func sredneeDvuh(chislo1, chislo2 int) float64 {
 	return float64(chislo1+chislo2) / 2
 }
